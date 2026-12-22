@@ -12,6 +12,8 @@ go run .
 
 Pass `-input path/to/inbox.json` after the command to use another file with the same structure. The JSON report goes to standard output. [Sample output](sample/review-queue.json) records all 24 decisions. [Client note](CLIENT-NOTE.md) describes the proposed pilot.
 
+[Watch the short terminal demo](demo/kelvin-inbox-demo.mp4) to see the sample run, a safety escalation, a routine status draft, and the tests.
+
 ## What the sample shows
 
 - **8 drafts for review.** The reply uses a single exact ticket match and a supported status from the snapshot. Message `m24` demonstrates case-insensitive and space-separated ticket IDs and a Hinglish reply.
