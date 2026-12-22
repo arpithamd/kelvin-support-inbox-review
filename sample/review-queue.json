@@ -1,0 +1,164 @@
+{
+  "ticket_snapshot_at": "2026-12-11T07:00:00+05:30",
+  "counts": {
+    "accounts_payable": 1,
+    "business_inquiries": 1,
+    "consolidate": 3,
+    "manual_review": 2,
+    "priority_service": 3,
+    "refunds": 2,
+    "restricted_privacy": 1,
+    "review_draft": 8,
+    "service_changes": 1,
+    "service_intake": 1,
+    "urgent_safety": 1
+  },
+  "decisions": [
+    {
+      "message_id": "m01",
+      "queue": "consolidate",
+      "reason": "Review together with the newer message",
+      "ticket": "SR-40112",
+      "related_message_id": "m15"
+    },
+    {
+      "message_id": "m02",
+      "queue": "refunds",
+      "reason": "Requires order and refund records"
+    },
+    {
+      "message_id": "m03",
+      "queue": "priority_service",
+      "reason": "Complaint, repeated failure, or conduct allegation",
+      "ticket": "SR-39877"
+    },
+    {
+      "message_id": "m04",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40130",
+      "draft": "Namaste, hamare service record mein SR-40130 ke liye technician abhi assign nahi hua hai. Visit ka samay confirm nahi hai."
+    },
+    {
+      "message_id": "m05",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40087",
+      "draft": "Hi, our service record shows SR-40087 scheduled for 12 December 2026, 14:00-17:00 IST. We don't have a confirmed arrival time within that window."
+    },
+    {
+      "message_id": "m06",
+      "queue": "accounts_payable",
+      "reason": "Supplier payment reminder"
+    },
+    {
+      "message_id": "m07",
+      "queue": "consolidate",
+      "reason": "Review together with the newer message",
+      "ticket": "SR-40112",
+      "related_message_id": "m15"
+    },
+    {
+      "message_id": "m08",
+      "queue": "restricted_privacy",
+      "reason": "Possible identity document or number"
+    },
+    {
+      "message_id": "m09",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40155",
+      "draft": "Hi, our service record shows SR-40155 scheduled for 15 December 2026, 10:00-13:00 IST. We don't have a confirmed arrival time within that window."
+    },
+    {
+      "message_id": "m10",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40102",
+      "draft": "Hi, our service record shows SR-40102 is awaiting a part. We don't have a confirmed visit date yet."
+    },
+    {
+      "message_id": "m11",
+      "queue": "urgent_safety",
+      "reason": "Possible appliance safety incident"
+    },
+    {
+      "message_id": "m12",
+      "queue": "consolidate",
+      "reason": "Review together with the newer message",
+      "ticket": "SR-40099",
+      "related_message_id": "m22"
+    },
+    {
+      "message_id": "m13",
+      "queue": "service_changes",
+      "reason": "Requested cancellation requires verification and action"
+    },
+    {
+      "message_id": "m14",
+      "queue": "manual_review",
+      "reason": "Incomplete service ticket reference"
+    },
+    {
+      "message_id": "m15",
+      "queue": "priority_service",
+      "reason": "Complaint, repeated failure, or conduct allegation",
+      "ticket": "SR-40112"
+    },
+    {
+      "message_id": "m16",
+      "queue": "business_inquiries",
+      "reason": "Commercial outreach"
+    },
+    {
+      "message_id": "m17",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40144",
+      "draft": "Hi, our service record shows SR-40144 scheduled for 12 December 2026, 14:00-17:00 IST. We don't have a confirmed arrival time within that window."
+    },
+    {
+      "message_id": "m18",
+      "queue": "refunds",
+      "reason": "Requires order and refund records"
+    },
+    {
+      "message_id": "m19",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40118",
+      "draft": "Hi, our service record shows SR-40118 scheduled for 13 December 2026, 10:00-13:00 IST. We don't have a confirmed arrival time within that window."
+    },
+    {
+      "message_id": "m20",
+      "queue": "priority_service",
+      "reason": "Complaint, repeated failure, or conduct allegation",
+      "ticket": "SR-40093"
+    },
+    {
+      "message_id": "m21",
+      "queue": "manual_review",
+      "reason": "Referenced ticket is absent from the export",
+      "ticket": "SR-40160"
+    },
+    {
+      "message_id": "m22",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40099",
+      "draft": "Hi, our service record shows SR-40099 scheduled for 12 December 2026, 10:00-13:00 IST. We don't have a confirmed arrival time within that window."
+    },
+    {
+      "message_id": "m23",
+      "queue": "service_intake",
+      "reason": "New installation request"
+    },
+    {
+      "message_id": "m24",
+      "queue": "review_draft",
+      "reason": "Exact ticket match. Verify customer and current status before sending",
+      "ticket": "SR-40133",
+      "draft": "Namaste, hamare service record mein SR-40133 ki visit 14 December 2026 ko 14:00-17:00 IST ke beech scheduled hai. Technician ka exact arrival time abhi confirm nahi hai."
+    }
+  ]
+}
